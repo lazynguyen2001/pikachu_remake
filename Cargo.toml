@@ -1,0 +1,11 @@
+[package]
+name = "pikachu_remake"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+macroquad = "0.4"
+
+[build-dependencies]
+winres = "0.1"
+image = { version = "0.24", default-features = false, features = ["png", "ico"] }
